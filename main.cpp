@@ -466,7 +466,7 @@ int main()
     int ac;
     cout << " Enter the accuracy that you have: " << endl;
     cin >> ac;
-    if (n >= 4 && n < 12) {
+    if (n >= 4 && n <= 12) {
         if (n == 4)
         {
             double t1, t2, t3, t4;
